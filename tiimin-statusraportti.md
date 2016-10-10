@@ -1,4 +1,4 @@
-### Statusraportti
+# Statusraportti
 
 Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. 
 Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
@@ -16,8 +16,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ###Totaalisia esteitä
 
-###Katselmoinnit
-
+##Katselmoinnit
 Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
@@ -28,8 +27,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Kommunikaatio toimeksiantalle | | ||
 
 
-### Projektidokumentaatio
-
+## Projektidokumentaatio
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:-:|:-:|:-:|:-:|:-:|
 | Salassapitosopimus | tarvitaanko? | ||
