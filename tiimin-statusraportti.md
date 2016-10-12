@@ -20,16 +20,16 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
-|:-:|:-:|:-:|:-:|:-:|
+|:--|:--:|:--:|:--:|:--:|
 | Työskentelytilat | Missä tilassa ryhmä toimii | ||
 | Työkalut ja koneet | Millä välineillä työskennellään | ||
 | Versiohallinta | | ||
-| Kommunikaatio toimeksiantalle | | ||
+| Kommunikointi | | ||
 
 
 ## Projektidokumentaatio
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
-|:-:|:-:|:-:|:-:|:-:|
+|:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | tarvitaanko? | ||
 | Esivaatimusmäärittely | | ||
 | Projektisuunnitelma   | ||
@@ -38,6 +38,6 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Testaussuunnitelma | | ||
 | Julkaisusuunnitelma | | ||
 | Lähdekoodi | | ||
-| Tekninendokumentaati (Arkkitehtuuri+toiminnallinenmäärittely) | | ||
+| Tekninen dokumentaatio | | ||
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||
