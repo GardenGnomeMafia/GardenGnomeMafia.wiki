@@ -6,13 +6,16 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ##Tiimin yleistilanne
 
 ###Missä mennään yleisesti..
-- Edistymisiä
+ * Asiakas piti toimeksiannon esittelyn
+ * Projektitila varmistettu (mittauslabra). Koneita ei ollut vielä. Avaimet hankinnassa.
+ * Pidettiin palaveri ryhmän kanssa, jossa purettiin toimeksiantoa
 
 ###Onko onnistumisia
-- Ongelmia
+ * Toimeksiantaja perusti Slack-organisaation, johon ryhmäläiset ovat liittyneet
 
 ###Onko ongelmia
-- Esteitä
+ * Ryhmällä on toimeksiannosta vielä vähän sumea kuva. Pyritään parantamaan tilannetta olemalla yhteydessä toimeksiantajaan.
+ * Työkalut ovat vielä täysin auki. Kysytään toimeksiantajan toiveita.
 
 ###Totaalisia esteitä
 
