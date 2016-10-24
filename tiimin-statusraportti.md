@@ -5,6 +5,8 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ##Tiimin yleistilanne
 
+##Vko. 41
+
 ###Missä mennään yleisesti..
  * Asiakas piti toimeksiannon esittelyn
  * Projektitila varmistettu (mittauslabra). Koneita ei ollut vielä. Avaimet hankinnassa.
@@ -16,6 +18,19 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ###Onko ongelmia
  * Ryhmällä on toimeksiannosta vielä vähän sumea kuva. Pyritään parantamaan tilannetta olemalla yhteydessä toimeksiantajaan.
  * Työkalut ovat vielä täysin auki. Kysytään toimeksiantajan toiveita.
+
+###Totaalisia esteitä
+
+##Vko. 42
+
+###Missä mennään yleisesti..
+ * Ei edistymistä
+
+###Onko onnistumisia
+ * Ei edistymistä
+
+###Onko ongelmia
+ * Ei edistymistä
 
 ###Totaalisia esteitä
 
