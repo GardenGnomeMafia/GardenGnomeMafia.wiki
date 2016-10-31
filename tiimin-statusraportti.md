@@ -26,7 +26,7 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
 |:--|:--:|:--:|:--:|:--:|
-| Työskentelytilat | D432 | 26.10.2016 | Eppu Heilimo |
+| Työskentelytilat | D432 (sähkölabra) | 26.10.2016 | Eppu Heilimo |
 | Työkalut ja koneet | Kannettavat tietokoneet (+ mahdolliset pöytäkoneet) | 26.10.2016 | Lauri Korte |
 | Versiohallinta | | ||
 | Kommunikointi | | ||
