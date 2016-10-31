@@ -26,8 +26,8 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
 |:--|:--:|:--:|:--:|:--:|
-| Työskentelytilat | Missä tilassa ryhmä toimii | ||
-| Työkalut ja koneet | Millä välineillä työskennellään | ||
+| Työskentelytilat | D432 | 26.10.2016 | Eppu Heilimo |
+| Työkalut ja koneet | Kannettavat tietokoneet (+ mahdolliset pöytäkoneet) | 26.10.2016 | Lauri Korte |
 | Versiohallinta | | ||
 | Kommunikointi | | ||
 
