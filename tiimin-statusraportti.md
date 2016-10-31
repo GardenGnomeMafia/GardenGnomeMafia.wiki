@@ -5,6 +5,8 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ##Tiimin yleistilanne
 
+[**Vanhat viestit**](vanhat-statukset)
+
 ##Vko. 41
 
 ###Missä mennään yleisesti
@@ -35,6 +37,19 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ###Totaalisia esteitä
 
 ##Vko. 43
+
+###Missä mennään yleisesti
+ * 
+
+###Onko onnistumisia
+ * 
+
+###Onko ongelmia
+ * 
+
+###Totaalisia esteitä
+
+##Vko. 44
 
 ###Missä mennään yleisesti
  * 
