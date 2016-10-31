@@ -1,0 +1,42 @@
+# Statusraportti - Vanhat uutimet
+##Vko. 41
+
+###Missä mennään yleisesti
+ * Asiakas piti toimeksiannon esittelyn
+ * Projektitila varmistettu (mittauslabra). Koneita ei ollut vielä. Avaimet hankinnassa.
+ * Pidettiin palaveri ryhmän kanssa, jossa purettiin toimeksiantoa
+
+###Onko onnistumisia
+ * Toimeksiantaja perusti Slack-organisaation, johon ryhmäläiset ovat liittyneet
+
+###Onko ongelmia
+ * Ryhmällä on toimeksiannosta vielä vähän sumea kuva. Pyritään parantamaan tilannetta olemalla yhteydessä toimeksiantajaan.
+ * Työkalut ovat vielä täysin auki. Kysytään toimeksiantajan toiveita.
+
+###Totaalisia esteitä
+
+##Vko. 42
+
+###Missä mennään yleisesti
+ * Ei edistymistä
+
+###Onko onnistumisia
+ * Ei edistymistä
+
+###Onko ongelmia
+ * Ei edistymistä
+
+###Totaalisia esteitä
+
+##Vko. 43
+
+###Missä mennään yleisesti
+ * 
+
+###Onko onnistumisia
+ * 
+
+###Onko ongelmia
+ * 
+
+###Totaalisia esteitä
