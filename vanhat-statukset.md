@@ -31,12 +31,12 @@
 ##Vko. 43
 
 ###Missä mennään yleisesti
- * 
+ * Tehtiin esimäärittelyn alustavaa esimäärittelyä.
 
 ###Onko onnistumisia
- * 
+ * Saimme jaettua alustavia hommia ryhmän jäsenille.
 
 ###Onko ongelmia
- * 
+ * Ei tiedossa olevia ongelmia.
 
 ###Totaalisia esteitä
