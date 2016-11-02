@@ -36,10 +36,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 ## Projektidokumentaatio
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
-| Salassapitosopimus | tarvitaanko? | ||
-| Esivaatimusmäärittely | | ||
+| Salassapitosopimus | NDA tulossa... | ||
+| Esivaatimusmäärittely | Tulossa | ||
 | Projektisuunnitelma   | ||
-| Esivaatimusmäärittely | | ||
 | Vaatimusmäärittely | | ||
 | Testaussuunnitelma | | ||
 | Julkaisusuunnitelma | | ||
