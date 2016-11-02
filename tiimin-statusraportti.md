@@ -5,7 +5,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ##Tiimin yleistilanne
 
-[**Vanhat viestit**](vanhat-statukset)
+###[Vanhat statukset löydät täältä!](vanhat-statukset)
 
 
 ##Vko. 44
