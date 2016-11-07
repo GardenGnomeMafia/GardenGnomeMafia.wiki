@@ -10,14 +10,14 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ##Vko. 45
 
 ###Missä mennään yleisesti
- * Toimeksiantajaan on oltu yhteydessä.
- * Keskustelua käydään viikolla **45**.
+ * Tällä viikolla tarkoitus keskustella asiakkaan kanssa.
+ * Odotamme sopivaa aikaa keskustelulle asiakkaan puolesta.
 
 ###Onko onnistumisia
- * Kontaktia on saatu.
+ * Ei toistaiseksi.
 
 ###Onko ongelmia
- * Hidas kommunikointi.
+ * Ei toistaiseksi.
 
 ###Totaalisia esteitä
 
