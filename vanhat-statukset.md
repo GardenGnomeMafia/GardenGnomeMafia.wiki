@@ -40,3 +40,17 @@
  * Ei tiedossa olevia ongelmia.
 
 ###Totaalisia esteitä
+
+##Vko. 44
+
+###Missä mennään yleisesti
+ * Toimeksiantajaan on oltu yhteydessä.
+ * Keskustelua käydään viikolla **45**.
+
+###Onko onnistumisia
+ * Kontaktia on saatu.
+
+###Onko ongelmia
+ * Hidas kommunikointi.
+
+###Totaalisia esteitä
