@@ -8,4 +8,4 @@
 - Antti Mäkelä
 - Santeri Taponen
 
-### [Projektin statuksen löydät täältä!]()
+### [Projektin statuksen löydät täältä!](https://github.com/GardenGnomeMafia/GardenGnomeMafia/wiki/tiimin-statusraportti)
