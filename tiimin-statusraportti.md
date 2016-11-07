@@ -7,8 +7,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ###[Vanhat statukset löydät täältä!](vanhat-statukset)
 
-
-##Vko. 44
+##Vko. 45
 
 ###Missä mennään yleisesti
  * Toimeksiantajaan on oltu yhteydessä.
