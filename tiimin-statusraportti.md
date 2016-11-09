@@ -23,6 +23,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ###Totaalisia esteitä
 * Ei toistaiseksi.
+
 ***
 
 ##Katselmoinnit
