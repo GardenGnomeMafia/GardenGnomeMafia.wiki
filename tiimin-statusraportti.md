@@ -27,9 +27,9 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
 |:--|:--:|:--:|:--:|:--:|
 | Työskentelytilat | D432 (sähkölabra) | 26.10.2016 | Eppu Heilimo |
-| Työkalut ja koneet | Kannettavat tietokoneet (+ mahdolliset pöytäkoneet) | 26.10.2016 | Lauri Korte |
+| Työkalut ja koneet | Kannettavat tietokoneet | 26.10.2016 | Lauri Korte |
 | Versiohallinta | | ||
-| Kommunikointi | | ||
+| Kommunikointi | Slack | 5.10.2016 ||
 
 
 ## Projektidokumentaatio
@@ -37,11 +37,11 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 |:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | NDA tulossa... | ||
 | Esivaatimusmäärittely | Tulossa | ||
-| Projektisuunnitelma   | ||
-| Vaatimusmäärittely | | ||
+| Projektisuunnitelma | ||
+| Vaatimusmäärittely | Tulossa | ||
 | Testaussuunnitelma | | ||
 | Julkaisusuunnitelma | | ||
-| Lähdekoodi | | ||
+| Lähdekoodi |  | ||
 | Tekninen dokumentaatio | | ||
 | Käyttöohje | | ||
 | Oppimispäiväkirja | |  ||
