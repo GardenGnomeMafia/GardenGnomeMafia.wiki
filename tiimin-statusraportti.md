@@ -11,7 +11,7 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 
 ## Vko. 46
 ### Missä mennään yleisesti
-* Keskustelu Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
+* Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
 
 ### Onko onnistumisia
