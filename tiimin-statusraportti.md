@@ -6,10 +6,20 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ###[Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
+***
 
 ## Tiimin yleistilanne
+**Tiimin status tulevalle, nykyiselle ja menneelle viikolle.**
 
-## Vko. 46
+## Tuleva viikko - vko. 47
+<!--
+### Missä mennään yleisesti
+### Onko onnistumisia
+### Onko ongelmia
+### Totaalisia esteitä
+-->
+
+## Nykyinen viikko - vko. 46
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
@@ -17,12 +27,28 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ### Onko onnistumisia
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
 
+## Edellinen viikko - vko. 45
+### Missä mennään yleisesti
+* Tällä viikolla tarkoitus keskustella asiakkaan kanssa.
+* Odotamme sopivaa aikaa keskustelulle asiakkaan puolesta.
+* Esittely Mannisen Pasille tehty maanantaita 14.11. klo 16.30 varten.
+* Todennäköisiä teknologioita kartoitettu.
+
+### Onko onnistumisia
+* Maanantain 14.11. esittely valmiina.
+
+
+<!-- Tämä template on tarkoitettu statuksen ylläpitoon!
+### Missä mennään yleisesti
+
+### Onko onnistumisia
+
 ### Onko ongelmia
-* 
 
 ### Totaalisia esteitä
-* 
+-->
 
+***
 ***
 
 ##Katselmoinnit
