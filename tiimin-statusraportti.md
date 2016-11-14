@@ -1,16 +1,12 @@
 # Statusraportti
-
-Tämä on tilannekatsaus, jonka avulla viestitään ohjaajalle, mitkä osa-alueet ryhmä on suorittanut. 
-Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyväksyvä osapuolta pitää myös informoida ja tarvittaessa järjestää katselmointitilaisuus. Tärkeintä on, että alla olevat vaiheet saadaan täyttymään. (Jos projektissa ei koeta tarvetta joillekkin alla olevista voidaan ne kuitata yhdessä ohjaajan ja tilaajan kanssa)
+Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalta, nykyiseltä sekä edelliseltä viikolta. Tätä vanhemmat statukset löydät erilliseltä sivulta.
 
 ###[Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-***
 
 ## Tiimin yleistilanne
-**Tiimin status tulevalle, nykyiselle ja menneelle viikolle.**
-
+>
 ## Tuleva viikko - vko. 47
 <!--
 ### Missä mennään yleisesti
@@ -20,22 +16,22 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 -->
 
 ***
-
+>
 ## Nykyinen viikko - vko. 46
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
-
+>
 ### Onko onnistumisia
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
 
 ***
-
+>
 ## Edellinen viikko - vko. 45
 ### Missä mennään yleisesti
 * Esittely Mannisen Pasille tehty maanantaita 14.11. klo 16.30 varten.
 * Todennäköisiä teknologioita kartoitettu.
-
+>
 ### Onko onnistumisia
 * Maanantain 14.11. esittely valmiina.
 
