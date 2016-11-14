@@ -4,22 +4,6 @@
 
 ***
 
-##Vko. 45
-###Missä mennään yleisesti
-* Tällä viikolla tarkoitus keskustella asiakkaan kanssa.
-* Odotamme sopivaa aikaa keskustelulle asiakkaan puolesta.
-* Esittely Mannisen Pasille tehty maanantaita 14.11. klo 16.30 varten.
-* Todennäköisiä teknologioita kartoitettu.
-
-###Onko onnistumisia
-* Maanantain 14.11. esittely valmiina.
-
-###Onko ongelmia
-* Yhteyttä asiakkaaseen ei tällä viikolla toistaiseksi ole ollut.
-
-###Totaalisia esteitä
-* Ei toistaiseksi.
-
 ##Vko. 44
 ###Missä mennään yleisesti
  * Toimeksiantajaan on oltu yhteydessä.
