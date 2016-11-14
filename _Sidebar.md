@@ -1,0 +1,1 @@
+![](https://github.com/GardenGnomeMafia/gardengnomemafia.github.io/blob/master/images/gnome.png)
