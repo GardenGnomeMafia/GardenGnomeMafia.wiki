@@ -19,6 +19,8 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ### Totaalisia esteitä
 -->
 
+***
+
 ## Nykyinen viikko - vko. 46
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
@@ -27,10 +29,10 @@ Ryhmän vetäjä kuittaa tarvittaessa osa-alueen täyttyneeksi, jos niin on! Hyv
 ### Onko onnistumisia
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
 
+***
+
 ## Edellinen viikko - vko. 45
 ### Missä mennään yleisesti
-* Tällä viikolla tarkoitus keskustella asiakkaan kanssa.
-* Odotamme sopivaa aikaa keskustelulle asiakkaan puolesta.
 * Esittely Mannisen Pasille tehty maanantaita 14.11. klo 16.30 varten.
 * Todennäköisiä teknologioita kartoitettu.
 
