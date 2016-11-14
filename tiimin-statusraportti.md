@@ -5,7 +5,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 
 ***
 
-## Tiimin yleistilanne
 >
 ## Tuleva viikko - vko. 47
 <!--
@@ -21,6 +20,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
+* asdasdasdasdasdasdasdasdasd
 >
 ### Onko onnistumisia
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
