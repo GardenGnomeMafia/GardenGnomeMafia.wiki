@@ -20,10 +20,14 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
-* asdasdasdasdasdasdasdasdasd
+* Esimäärittelyn kirjoittelua.
+* Projektisopimuksen muotoilua.
 >
 ### Onko onnistumisia
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
+* Asiakkaalta saatu hyvät lähtökohdat projektin eteenpäin viemiseksi.
+
+
 
 ***
 >
