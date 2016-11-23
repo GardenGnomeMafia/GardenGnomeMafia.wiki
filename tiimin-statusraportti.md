@@ -1,8 +1,6 @@
 # Statusraportti
 Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalta, nykyiseltä sekä edelliseltä viikolta. Tätä vanhemmat statukset löydät erilliseltä sivulta.
 
-Tämä sivu näkyy projektissa mukana oleville JAMKin edustajille sekä asiakkaalle.
-
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
@@ -22,6 +20,7 @@ Tämä sivu näkyy projektissa mukana oleville JAMKin edustajille sekä asiakkaa
 * Viikoittainen palaveri asiakkaan kanssa käyty maanantaina 21.11. klo 13:55 - 14:48.
 * Virallinen roolitus, riskienkartoittaminen, dokumentit kuntoon sekä sopimus lähetetty asiakkaalle.
 * Katselmointi vol.2 Pasi Mannisen kanssa keskiviikkona 23.11. klo 12:15 eteenpäin.
+* Saimme 
 >
 ### Onko onnistumisia
 * Asiakkaalta saatiin tarkentavia tietoja projektiin liittyen.
@@ -41,7 +40,6 @@ Tämä sivu näkyy projektissa mukana oleville JAMKin edustajille sekä asiakkaa
 * Asiakkaalta saatu hyvät lähtökohdat projektin eteenpäin viemiseksi.
 
 ***
-***
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
 ### Missä mennään yleisesti
@@ -53,8 +51,10 @@ Tämä sivu näkyy projektissa mukana oleville JAMKin edustajille sekä asiakkaa
 ### Totaalisia esteitä
 -->
 
-##Katselmoinnit
-Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
+***
+***
+
+## Katselmoinnit
 
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Kuka hyväksyy | Kuka vastaa  |
 |:--|:--:|:--:|:--:|:--:|
@@ -68,9 +68,10 @@ Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/to
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | NDA tulossa... | ||
-| Esivaatimusmäärittely | Tulossa | ||
+| Esivaatimusmäärittely |  | ||
 | Projektisuunnitelma | ||
 | Vaatimusmäärittely | Tulossa | ||
+| [**Riskienhallinta**](riskikartoitus) |  |  |  | Santeri |
 | Testaussuunnitelma | | ||
 | Julkaisusuunnitelma | | ||
 | Lähdekoodi |  | ||
