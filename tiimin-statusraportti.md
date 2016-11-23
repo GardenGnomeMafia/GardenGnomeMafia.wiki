@@ -1,6 +1,8 @@
 # Statusraportti
 Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalta, nykyiseltä sekä edelliseltä viikolta. Tätä vanhemmat statukset löydät erilliseltä sivulta.
 
+Tämä sivu näkyy projektissa mukana oleville JAMKin edustajille sekä asiakkaalle.
+
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
