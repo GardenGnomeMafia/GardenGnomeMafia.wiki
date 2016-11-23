@@ -39,6 +39,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 * Asiakkaalta saatu hyvät lähtökohdat projektin eteenpäin viemiseksi.
 
 ***
+***
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
 ### Missä mennään yleisesti
@@ -49,9 +50,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 
 ### Totaalisia esteitä
 -->
-
-***
-***
 
 ##Katselmoinnit
 Kirjataan tähän kaikki muutokset, jos ko. osa-alue on käyty läpi ohjaajan/toimeksiantajan kanssa! Ei kirjata mitään, jollet ole sitä tarkistanut ainakin ohjaajan kanssa.
