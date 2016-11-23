@@ -71,7 +71,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 | Esivaatimusmäärittely |  | ||
 | Projektisuunnitelma | ||
 | Vaatimusmäärittely | Tulossa | ||
-| [**Riskienhallinta**](riskikartoitus) |  |  |  | Santeri |
+| Riskienhallinta|  |  |  | Santeri |
 | Testaussuunnitelma | | ||
 | Julkaisusuunnitelma | | ||
 | Lähdekoodi |  | ||
