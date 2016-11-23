@@ -1,12 +1,12 @@
 # Statusraportti
 Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalta, nykyiseltä sekä edelliseltä viikolta. Tätä vanhemmat statukset löydät erilliseltä sivulta.
 
-###[Vanhat statukset löydät täältä!](vanhat-statukset)
+### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
 
+## Tuleva viikko - vko. 48
 >
-## Tuleva viikko - vko. 47
 <!--
 ### Missä mennään yleisesti
 ### Onko onnistumisia
@@ -14,9 +14,20 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Totaalisia esteitä
 -->
 
-***
+## Nykyinen viikko - vko. 47
 >
-## Nykyinen viikko - vko. 46
+### Missä mennään yleisesti
+* Viikoittainen palaveri asiakkaan kanssa käyty maanantaina 21.11. klo 13:55 - 14:48.
+* Virallinen roolitus, riskienkartoittaminen, dokumentit kuntoon sekä sopimus lähetetty asiakkaalle.
+* Katselmointi vol.2 Pasi Mannisen kanssa keskiviikkona 23.11. klo 12:15 eteenpäin.
+>
+### Onko onnistumisia
+* Asiakkaalta saatiin tarkentavia tietoja projektiin liittyen.
+
+***
+
+## Edellinen  viikko - vko. 46
+>
 ### Missä mennään yleisesti
 * Katselmointi Pasi Mannisen kanssa maanantaina 14.11. klo 16:30 eteenpäin.
 * Keskustelu asiakkaan kanssa tapahtuu tiistaina 15.11. klo 10:00 eteenpäin.
@@ -27,18 +38,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 * Projektia saadaan todennäköisesti vietyä eteenpäin tiistaisen keskustelun saattelemana. 
 * Asiakkaalta saatu hyvät lähtökohdat projektin eteenpäin viemiseksi.
 
-
-
 ***
->
-## Edellinen viikko - vko. 45
-### Missä mennään yleisesti
-* Esittely Mannisen Pasille tehty maanantaita 14.11. klo 16.30 varten.
-* Todennäköisiä teknologioita kartoitettu.
->
-### Onko onnistumisia
-* Maanantain 14.11. esittely valmiina.
-
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
 ### Missä mennään yleisesti
