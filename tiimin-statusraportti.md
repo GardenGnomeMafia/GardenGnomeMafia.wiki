@@ -19,8 +19,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Missä mennään yleisesti
 * Tuotamme dokumentaatioita, suunnitelma, vaatimusmäärittely ja sopimuksen vahvistaminen.
 * Sovimme, että mikään ei tule hajoamaan silloin, kun emme ole tehneet backupia.
-* pöö, tämä on testi gitin päivitykseen
-* vielä toinen rivi
 >
 ### Onko onnistumisia
 * Sopimus lähetetty, ei vielä vastausta.
