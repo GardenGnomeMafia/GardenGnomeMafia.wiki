@@ -19,12 +19,11 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Missä mennään yleisesti
 * Tuotamme dokumentaatioita, suunnitelma, vaatimusmäärittely ja sopimuksen vahvistaminen.
 * Sovimme, että mikään ei tule hajoamaan silloin, kun emme ole tehneet backupia.
+* Sopimus on hyväksytty toimeksiantajan puolelta.
+* Projektisuunnitelma ja vaatimusmäärittely valmis.
 >
 ### Onko onnistumisia
-* Sopimus lähetetty, ei vielä vastausta.
-> 
-### Onko ongelmia
-* Sopimuksen kommentointia odotetaan vielä.
+* Sopimus lähetetty toimeksiantajalle ja hyväksytty; tulossa allekirjoitettavaksi .
 
 ## Edellinen viikko - vko. 47
 >
