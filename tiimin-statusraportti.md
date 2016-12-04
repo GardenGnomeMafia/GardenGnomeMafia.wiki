@@ -25,17 +25,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Onko onnistumisia
 * Sopimus lähetetty toimeksiantajalle ja hyväksytty; tulossa allekirjoitettavaksi .
 
-## Edellinen viikko - vko. 47
->
-### Missä mennään yleisesti
-* Viikoittainen palaveri asiakkaan kanssa käyty maanantaina 21.11. klo 13:55 - 14:48.
-* Virallinen roolitus, riskienkartoittaminen, dokumentit kuntoon sekä sopimus lähetetty asiakkaalle.
-* Katselmointi vol.2 Pasi Mannisen kanssa keskiviikkona 23.11. klo 12:15 eteenpäin.
-* Saimme 2 x Raspberry Pi3 käyttöömme lisäosineen.
->
-### Onko onnistumisia
-* Asiakkaalta saatiin tarkentavia tietoja projektiin liittyen.
-
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
 ### Missä mennään yleisesti
