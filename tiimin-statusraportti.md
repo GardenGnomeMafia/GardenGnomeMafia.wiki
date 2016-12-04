@@ -4,8 +4,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-
-## Tuleva viikko - vko. 49
+## Tuleva viikko - vko. 50
 >
 <!--
 ### Missä mennään yleisesti
@@ -14,7 +13,13 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Totaalisia esteitä
 -->
 
-## Nykyinen viikko - vko. 48
+## Nykyinen viikko - vko. 49
+>
+### Missä mennään yleisesti
+* Viimeiset dokumentaatiot syksyltä kuntoon.
+* Projektisopimuksen allekirjoitus keskiviikkona kaikkien ollessa paikalla. (?)
+
+## Edellinen viikko - vko. 48
 >
 ### Missä mennään yleisesti
 * Tuotamme dokumentaatioita, suunnitelma, vaatimusmäärittely ja sopimuksen vahvistaminen.
