@@ -58,9 +58,9 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | NDA tulossa... | ||
-| Esivaatimusmäärittely |  |  ||
-| Projektisuunnitelma | ||
-| Vaatimusmäärittely | Tulossa | ||
+| Esivaatimusmäärittely | Tehty  | Bittium ja projektipäällikkö | Kaikki |
+| Projektisuunnitelma | Katselmoinnissa  ||
+| Vaatimusmäärittely | Katselmoinnissa | ||
 | Riskienhallinta|  |  |  | Santeri |
 | Testaussuunnitelma | | | Antti |
 | Julkaisusuunnitelma |  | |  |
