@@ -58,13 +58,13 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | NDA tulossa... | ||
-| Esivaatimusmäärittely |  | ||
+| Esivaatimusmäärittely |  |  ||
 | Projektisuunnitelma | ||
 | Vaatimusmäärittely | Tulossa | ||
 | Riskienhallinta|  |  |  | Santeri |
-| Testaussuunnitelma | | ||
-| Julkaisusuunnitelma | | ||
-| Lähdekoodi |  | ||
-| Tekninen dokumentaatio | | ||
-| Käyttöohje | | ||
-| Oppimispäiväkirja | |  ||
+| Testaussuunnitelma | | | Antti |
+| Julkaisusuunnitelma |  | |  |
+| Lähdekoodi |  | | |
+| Tekninen dokumentaatio | | | Kaikki |
+| Käyttöohje | | | Kaikki |
+| Oppimispäiväkirja | |  | Kaikki |
