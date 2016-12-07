@@ -62,9 +62,9 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 | Projektisuunnitelma | Katselmoinnissa  ||
 | Vaatimusmäärittely | Katselmoinnissa | ||
 | Riskienhallinta|  |  |  | Santeri |
-| Testaussuunnitelma | | | Antti |
+| Testaussuunnitelma | | | | Antti |
 | Julkaisusuunnitelma |  | |  |
 | Lähdekoodi |  | | |
-| Tekninen dokumentaatio | | | Kaikki |
-| Käyttöohje | | | Kaikki |
-| Oppimispäiväkirja | |  | Kaikki |
+| Tekninen dokumentaatio | | | | Kaikki |
+| Käyttöohje | | | | Kaikki |
+| Oppimispäiväkirja | | | | Kaikki |
