@@ -17,7 +17,8 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 >
 ### Missä mennään yleisesti
 * Viimeiset dokumentaatiot syksyltä kuntoon.
-* Projektisopimuksen allekirjoitus keskiviikkona kaikkien ollessa paikalla. (?)
+* Projektisopimuksen allekirjoitus keskiviikkona kaikkien ollessa paikalla.
+* Testisuunnitelman kirjoittamista.
 
 ## Edellinen viikko - vko. 48
 >
@@ -58,7 +59,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
 | Salassapitosopimus | NDA tulossa... | ||
-| Esivaatimusmäärittely | Tehty  | Bittium ja projektipäällikkö | Kaikki |
+| Esivaatimusmäärittely | Tehty |  | Bittium ja projektipäällikkö | Kaikki |
 | Projektisuunnitelma | Katselmoinnissa  ||
 | Vaatimusmäärittely | Katselmoinnissa | ||
 | Riskienhallinta|  |  |  | Santeri |
