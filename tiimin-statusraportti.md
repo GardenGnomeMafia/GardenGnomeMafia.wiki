@@ -4,32 +4,23 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-## Tuleva viikko - vko. 50
+## Nykyinen viikko - vko. 50
 >
-<!--
 ### Missä mennään yleisesti
+* Korjauksia dokumentaatioon, etenkin vaatimusmäärittelyyn.
+
+<!--
 ### Onko onnistumisia
 ### Onko ongelmia
 ### Totaalisia esteitä
 -->
 
-## Nykyinen viikko - vko. 49
+## Edellinen viikko - vko. 49
 >
 ### Missä mennään yleisesti
 * Viimeiset dokumentaatiot syksyltä kuntoon.
 * Projektisopimuksen allekirjoitus keskiviikkona kaikkien ollessa paikalla.
 * Testisuunnitelman kirjoittamista.
-
-## Edellinen viikko - vko. 48
->
-### Missä mennään yleisesti
-* Tuotamme dokumentaatioita, suunnitelma, vaatimusmäärittely ja sopimuksen vahvistaminen.
-* Sovimme, että mikään ei tule hajoamaan silloin, kun emme ole tehneet backupia.
-* Sopimus on hyväksytty toimeksiantajan puolelta.
-* Projektisuunnitelma ja vaatimusmäärittely valmis.
->
-### Onko onnistumisia
-* Sopimus lähetetty toimeksiantajalle ja hyväksytty; tulossa allekirjoitettavaksi .
 
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
