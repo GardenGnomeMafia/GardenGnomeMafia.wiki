@@ -7,14 +7,13 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 
 **Projektiryhmä jää joululomalle viikolla 51; maanantaina 19. pnä joulukuuta on vielä mahdollista pitää palaveri toimeksiantajan kanssa.** 
 
-**Projektin työstö jatkuu viikolla 3/2017, jolloin alkaa Sprint 1.**
+**Projektin työstö jatkuu viikolla 2/2017, jolloin alkaa Sprint 1.**
 
 ***
 ## Nykyinen viikko - vko. 50
 >
 ### Missä mennään yleisesti
 * Korjauksia dokumentaatioon, etenkin vaatimusmäärittelyyn.
-* 
 
 <!--
 ### Onko onnistumisia
