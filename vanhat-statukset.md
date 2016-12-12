@@ -6,6 +6,17 @@
 
 ***
 
+## Vko. 48
+>
+### Missä mennään yleisesti
+* Tuotamme dokumentaatioita, suunnitelma, vaatimusmäärittely ja sopimuksen vahvistaminen.
+* Sovimme, että mikään ei tule hajoamaan silloin, kun emme ole tehneet backupia.
+* Sopimus on hyväksytty toimeksiantajan puolelta.
+* Projektisuunnitelma ja vaatimusmäärittely valmis.
+>
+### Onko onnistumisia
+* Sopimus lähetetty toimeksiantajalle ja hyväksytty; tulossa allekirjoitettavaksi.
+
 ## Vko. 47
 >
 ### Missä mennään yleisesti
