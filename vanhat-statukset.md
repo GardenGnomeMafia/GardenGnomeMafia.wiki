@@ -3,7 +3,7 @@
 ### Sivulta löytyy vanhat statukset uusimmasta vanhimpaan.
 
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
--l.sdkhgkjlshfkujdjnghfhklaghsufkgsjifglzdjgdfhliskadigkdjh
+
 ***
 ## Vko. 48
 >
