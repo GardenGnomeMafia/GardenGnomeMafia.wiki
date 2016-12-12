@@ -49,7 +49,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ## Projektidokumentaatio
 | Osa-alue | Tarkennus  | Hyväksyntä päivä | Hyväksyi | Vastaa (Tiimin puolesta)  |
 |:--|:--:|:--:|:--:|:--:|
-| Salassapitosopimus | NDA tulossa... | ||
+| Salassapitosopimus | Tehty | 7.12.2016 | Kaikki |  |
 | Esivaatimusmäärittely | Tehty |  | Bittium ja projektipäällikkö | Kaikki |
 | Projektisuunnitelma | Katselmoinnissa  ||
 | Vaatimusmäärittely | Katselmoinnissa | ||
