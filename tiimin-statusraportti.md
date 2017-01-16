@@ -5,29 +5,33 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 
 ***
 
-**Projektiryhmä jää joululomalle viikolla 51; maanantaina 19. pnä joulukuuta on vielä mahdollista pitää palaveri toimeksiantajan kanssa.** 
 
-**Projektin työstö jatkuu viikolla 2/2017, jolloin alkaa Sprint 1.**
+## Tuleva viikko - vko. 3
+>
+### Missä mennään yleisesti
+* Sprint 2 alkaa...
+***
+
+## Nykyinen viikko - vko. 2
+>
+### Missä mennään yleisesti
+* Sprint 1 käynnistyy määritellyn sisällön mukaisesti.
+* Kontittamista:
+  * Jenkins2 (Application Blocked t. Labrainssit)
+  * Gerrit
+* Työn suunnittelua, workflown raakile.
+* Docker kokeiluja DigitalOcean ympäristössä.
+>
+### Ongelmia
+* Muisti saattaa tulla loppumaan omilta virtuaalikoneilta sekä DigitalOceanin peruskoneesta.
+  * Tämä ei kuitenkaan ole suuri ongelma, käytämme Amazonin konetta tämän sijaan.
+>
+### Totaalisia esteitä
+* Labranet saattaa rajoittaa pääsyä joihinkin palveluihin ja portteihin.
+  * Tämä vain arvio, asiaan perehdytään lisää.
+  * **Asia korjattu nginx-ohjelmalla**, liikenne ohjataan porttiin, jota Labranet antaa käyttää.
 
 ***
-## Nykyinen viikko - vko. 50
->
-### Missä mennään yleisesti
-* Korjauksia dokumentaatioon, etenkin vaatimusmäärittelyyn.
-
-<!--
-### Onko onnistumisia
-### Onko ongelmia
-### Totaalisia esteitä
--->
-
-## Edellinen viikko - vko. 49
->
-### Missä mennään yleisesti
-* Viimeiset dokumentaatiot syksyltä kuntoon.
-* Projektisopimuksen allekirjoitus keskiviikkona kaikkien ollessa paikalla.
-* Testisuunnitelman kirjoittamista.
-
 
 <!-- Tämä template on tarkoitettu statuksen ylläpitoon!
 ### Missä mennään yleisesti
