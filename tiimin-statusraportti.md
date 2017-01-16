@@ -5,14 +5,21 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 
 ***
 
-
-## Tuleva viikko - vko. 3
+## Tuleva viikko - vko. 4
 >
 ### Missä mennään yleisesti
-* Sprint 2 alkaa...
-***
+* Sprint 3 alkaa...
 
-## Nykyinen viikko - vko. 2
+## Nykyinen viikko - vko. 3
+>
+### Missä mennään yleisesti
+* Työskentelemme CI-työkalujen parissa.
+* Konfigurointia kontituksiin.
+>
+### Ongelmia
+* Labranet-koneet olivat hajonneet päivitysten yhteydessä, data menetyksiä ei kuitenkaan tapahtunut.
+
+## Edellinen viikko - vko. 2
 >
 ### Missä mennään yleisesti
 * Sprint 1 käynnistyy määritellyn sisällön mukaisesti.
