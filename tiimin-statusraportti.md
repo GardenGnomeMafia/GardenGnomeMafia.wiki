@@ -8,7 +8,8 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ## Tuleva viikko - vko. 4
 >
 ### Missä mennään yleisesti
-* Sprint 3 alkaa...
+* Sprint 3 alkaa
+* Mapas-katselmus maanantaina 23.1. klo 13:30
 
 ## Nykyinen viikko - vko. 3
 >
