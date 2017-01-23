@@ -24,6 +24,7 @@
   * Tämä vain arvio, asiaan perehdytään lisää.
   * **Asia korjattu nginx-ohjelmalla**, liikenne ohjataan porttiin, jota Labranet antaa käyttää.
 
+***
 >
 **Projektiryhmä jää joululomalle viikolla 51; maanantaina 19. pnä joulukuuta on vielä mahdollista pitää palaveri toimeksiantajan kanssa.** 
 >
