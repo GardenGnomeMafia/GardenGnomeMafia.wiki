@@ -7,12 +7,12 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ## Tuleva viikko - vko. 5
 >
 ### Missä mennään yleisesti
-* Sprint 3 alkaa
-* Mapas-katselmus maanantaina 23.1. klo 13:30
+* Sprint 4 alkaa
 
 ## Nykyinen viikko - vko. 4
 >
 ### Missä mennään yleisesti
+* Sprint 3
 * Mapas-katselmus maanantaina 23.1. klo 13:30
 * Komponenttien hiontaa
 * Integraation suunnittelua
@@ -29,24 +29,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### Ongelmia
 * Labranet-koneet olivat hajonneet päivitysten yhteydessä, data menetyksiä ei kuitenkaan tapahtunut.
 
-## Edellinen viikko - vko. 2
->
-### Missä mennään yleisesti
-* Sprint 1 käynnistyy määritellyn sisällön mukaisesti.
-* Kontittamista:
-  * Jenkins2 (Application Blocked t. Labrainssit)
-  * Gerrit
-* Työn suunnittelua, workflown raakile.
-* Docker kokeiluja DigitalOcean ympäristössä.
->
-### Ongelmia
-* Muisti saattaa tulla loppumaan omilta virtuaalikoneilta sekä DigitalOceanin peruskoneesta.
-  * Tämä ei kuitenkaan ole suuri ongelma, käytämme Amazonin konetta tämän sijaan.
->
-### Totaalisia esteitä
-* Labranet saattaa rajoittaa pääsyä joihinkin palveluihin ja portteihin.
-  * Tämä vain arvio, asiaan perehdytään lisää.
-  * **Asia korjattu nginx-ohjelmalla**, liikenne ohjataan porttiin, jota Labranet antaa käyttää.
 
 ***
 
