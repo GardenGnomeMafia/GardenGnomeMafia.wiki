@@ -5,6 +5,25 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
+## Edellinen viikko - vko. 2
+>
+### Missä mennään yleisesti
+* Sprint 1 käynnistyy määritellyn sisällön mukaisesti.
+* Kontittamista:
+  * Jenkins2 (Application Blocked t. Labrainssit)
+  * Gerrit
+* Työn suunnittelua, workflown raakile.
+* Docker kokeiluja DigitalOcean ympäristössä.
+>
+### Ongelmia
+* Muisti saattaa tulla loppumaan omilta virtuaalikoneilta sekä DigitalOceanin peruskoneesta.
+  * Tämä ei kuitenkaan ole suuri ongelma, käytämme Amazonin konetta tämän sijaan.
+>
+### Totaalisia esteitä
+* Labranet saattaa rajoittaa pääsyä joihinkin palveluihin ja portteihin.
+  * Tämä vain arvio, asiaan perehdytään lisää.
+  * **Asia korjattu nginx-ohjelmalla**, liikenne ohjataan porttiin, jota Labranet antaa käyttää.
+
 >
 **Projektiryhmä jää joululomalle viikolla 51; maanantaina 19. pnä joulukuuta on vielä mahdollista pitää palaveri toimeksiantajan kanssa.** 
 >
