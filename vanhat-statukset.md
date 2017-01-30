@@ -5,7 +5,16 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
-## Edellinen viikko - vko. 2
+## Vko. 3
+>
+### Missä mennään yleisesti
+* Työskentelemme CI-työkalujen parissa.
+* Konfigurointia kontituksiin.
+>
+### Ongelmia
+* Labranet-koneet olivat hajonneet päivitysten yhteydessä, data menetyksiä ei kuitenkaan tapahtunut.
+
+## Vko. 2
 >
 ### Missä mennään yleisesti
 * Sprint 1 käynnistyy määritellyn sisällön mukaisesti.
