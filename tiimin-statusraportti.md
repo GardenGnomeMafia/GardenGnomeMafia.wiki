@@ -4,12 +4,18 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-## Tuleva viikko - vko. 5
+## Tuleva viikko - vko. 6
 >
 ### Missä mennään yleisesti
-* Sprint 4 alkaa
+* Sprint 5 alkaa
 
-## Nykyinen viikko - vko. 4
+## Nykyinen viikko - vko. 5
+>
+### Missä mennään yleisesti
+* Sprint 4
+* Integraation toteuttamista
+
+## Edellinen viikko - vko. 4
 >
 ### Missä mennään yleisesti
 * Sprint 3
@@ -19,15 +25,6 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 >
 ### Ongelmia
 * Käytettyjen teknologioiden resurssivaatimukset ovat ongelma.
-
-## Edellinen viikko - vko. 3
->
-### Missä mennään yleisesti
-* Työskentelemme CI-työkalujen parissa.
-* Konfigurointia kontituksiin.
->
-### Ongelmia
-* Labranet-koneet olivat hajonneet päivitysten yhteydessä, data menetyksiä ei kuitenkaan tapahtunut.
 
 
 ***
