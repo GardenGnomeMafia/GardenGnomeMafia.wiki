@@ -12,13 +12,15 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ## Nykyinen viikko - vko. 6
 >
 ### Missä mennään yleisesti
-* Sprint 5 alkaa
+* Sprint 5
+* 
 
 ## Edellinen viikko - vko. 5
 >
 ### Missä mennään yleisesti
 * Sprint 4
 * Integraation toteuttamista
+* Puolivälin demo saavutuksista
 
 
 ***
