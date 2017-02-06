@@ -5,6 +5,17 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
+## Vko. 4
+>
+### Missä mennään yleisesti
+* Sprint 3
+* Mapas-katselmus maanantaina 23.1. klo 13:30
+* Komponenttien hiontaa
+* Integraation suunnittelua
+>
+### Ongelmia
+* Käytettyjen teknologioiden resurssivaatimukset ovat ongelma.
+
 ## Vko. 3
 >
 ### Missä mennään yleisesti
