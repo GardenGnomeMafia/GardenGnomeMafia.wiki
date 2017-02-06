@@ -4,27 +4,21 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-## Tuleva viikko - vko. 6
+## Tuleva viikko - vko. 7
+>
+### Missä mennään yleisesti
+* Sprint 6 alkaa
+
+## Nykyinen viikko - vko. 6
 >
 ### Missä mennään yleisesti
 * Sprint 5 alkaa
 
-## Nykyinen viikko - vko. 5
+## Edellinen viikko - vko. 5
 >
 ### Missä mennään yleisesti
 * Sprint 4
 * Integraation toteuttamista
-
-## Edellinen viikko - vko. 4
->
-### Missä mennään yleisesti
-* Sprint 3
-* Mapas-katselmus maanantaina 23.1. klo 13:30
-* Komponenttien hiontaa
-* Integraation suunnittelua
->
-### Ongelmia
-* Käytettyjen teknologioiden resurssivaatimukset ovat ongelma.
 
 
 ***
