@@ -13,7 +13,7 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 >
 ### Missä mennään yleisesti
 * Sprint 5
-* 
+* Työkaluketjun korjailun ja viimeistelyn välistä toimintaa.
 
 ## Edellinen viikko - vko. 5
 >
