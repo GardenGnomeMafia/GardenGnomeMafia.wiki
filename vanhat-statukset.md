@@ -5,6 +5,13 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
+## Viikko - vko. 5
+>
+### Missä mennään yleisesti
+* Sprint 4
+* Integraation toteuttamista
+* Puolivälin demo saavutuksista
+
 ## Vko. 4
 >
 ### Missä mennään yleisesti
