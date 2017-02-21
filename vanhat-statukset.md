@@ -5,7 +5,7 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
-## Edellinen viikko - vko. 6
+## Vko. 6
 >
 ### Missä mennään yleisesti
 * Sprint 5
