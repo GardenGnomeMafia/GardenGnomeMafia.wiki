@@ -4,22 +4,25 @@ Tältä sivulta löydät tiimimme statusraportin. Statukset on kirjattu tulevalt
 ### [Vanhat statukset löydät täältä!](vanhat-statukset)
 
 ***
-## Tuleva viikko - vko. 8
+
+## Tuleva viikko - vko. 9
 >
 ### Missä mennään yleisesti
-* Sprint 7 alkaa
+* Hiihtoloma
 
-## Nykyinen viikko - vko. 7
+## Nykyinen viikko - vko. 8
+>
+### Missä mennään yleisesti
+* Sprint 7
+* Dokumentointia
+* Lopullinen hionta ja testaus
+
+## Edellinen viikko - vko. 7
 >
 ### Missä mennään yleisesti
 * Sprint 6
 * Osien hiomista
 
-## Edellinen viikko - vko. 6
->
-### Missä mennään yleisesti
-* Sprint 5
-* Työkaluketjun korjailun ja viimeistelyn välistä toimintaa.
 
 ***
 
