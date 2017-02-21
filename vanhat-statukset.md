@@ -5,7 +5,13 @@
 ### [Nykyinen status löytyy täältä!](tiimin-statusraportti)
 
 ***
-## Viikko - vko. 5
+## Edellinen viikko - vko. 6
+>
+### Missä mennään yleisesti
+* Sprint 5
+* Työkaluketjun korjailun ja viimeistelyn välistä toimintaa.
+
+## Vko. 5
 >
 ### Missä mennään yleisesti
 * Sprint 4
